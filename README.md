@@ -1,4 +1,4 @@
-<img width="612" height="697" alt="image" src="https://github.com/user-attachments/assets/59ccc9ff-a0d2-460d-872c-69446a6ecac4" /># 🩺 의료 불평등 완화 전이성 유방암 진단 예측  — 90일 이내 전이성 유방암 진단 예측
+# 🩺 의료 불평등 완화 전이성 유방암 진단 예측  — 90일 이내 전이성 유방암 진단 예측
 > **WiDS Datathon 2024** 수상작의 한계(통계적 근거 부재, 임상·형평성 간과)를 도메인 기반 피처 엔지니어링과 스태킹 앙상블로 개선한 프로젝트입니다.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
